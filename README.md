@@ -160,6 +160,7 @@ let words = toWords.convert(0.572, { currency: true, ignoreZeroCurrency: true })
 | Turkey              | Turkish    | tr-TR           |
 | Pakistan            | Urdu       | ur-PK           |
 | UAE                 | Arabic     | ar-AE           |
+| Lebanon             | Arabic     | ar-LB           |
 
 ## Inspiration for core logic
 
